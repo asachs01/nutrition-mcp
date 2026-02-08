@@ -1,0 +1,14 @@
+{
+  "name": "nutrition-mcp",
+  "version": "1.0.0",
+  "description": "USDA FoodData Central MCP server for nutrition lookup, meal logging, and macro tracking",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/server.test.js"
+  },
+  "keywords": ["mcp", "nutrition", "usda", "food", "macros"],
+  "author": "Aaron Sachs",
+  "license": "MIT",
+  "type": "module"
+}

@@ -1,0 +1,8 @@
+test/
+.github/
+.env
+.env.example
+.gitignore
+.releaserc.json
+skill/
+*.mcpb

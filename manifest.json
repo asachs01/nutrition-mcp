@@ -1,0 +1,13 @@
+{
+  "name": "nutrition-mcp",
+  "version": "1.0.0",
+  "description": "USDA FoodData Central MCP server — nutrition lookup, meal logging, and macro tracking",
+  "command": "node",
+  "args": ["src/server.js"],
+  "env": {
+    "USDA_API_KEY": {
+      "description": "USDA FoodData Central API key (get free at https://fdc.nal.usda.gov/api-key-signup)",
+      "required": true
+    }
+  }
+}
